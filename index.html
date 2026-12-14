@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="aurora">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akshay Yadav | Data Science Student</title>
+<meta name="description" content="Portfolio and CV of Akshay Yadav, BSc Data Science student.">
+<style>
+:root{--bg:#070b16;--bg2:#0e1630;--text:#e9eefc;--mute:#97a3c7;--a:#5eead4;--b:#818cf8;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12)}
+[data-theme=sunset]{--bg:#16090f;--bg2:#2a1020;--text:#fff1ec;--mute:#d3a9a6;--a:#ff9966;--b:#ff5e8a}
+[data-theme=light]{--bg:#f5f7fc;--bg2:#e6ecfa;--text:#14203d;--mute:#53608a;--a:#0f9d8a;--b:#4f46e5;--card:rgba(255,255,255,.75);--line:rgba(20,32,61,.14)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--text);background:radial-gradient(1200px 700px at 80% -10%,var(--bg2),var(--bg));background-attachment:fixed;transition:background .5s,color .5s;overflow-x:hidden}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+nav{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:10;display:flex;gap:4px;align-items:center;padding:6px;border:1px solid var(--line);border-radius:999px;background:var(--card);backdrop-filter:blur(14px);max-width:96vw;overflow-x:auto}
+nav a,nav button{color:var(--text);text-decoration:none;font-size:13px;padding:8px 13px;border-radius:999px;border:0;background:none;cursor:pointer;white-space:nowrap;font-family:inherit;transition:background .25s}
+nav a:hover,nav button:hover{background:var(--line)}
+main{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 20px 80px}
+section{padding:90px 0 20px}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding-top:80px}
+.hero h1{font-size:clamp(40px,8vw,84px);margin:0;line-height:1.05;letter-spacing:-.03em}
+.grad{background:linear-gradient(90deg,var(--a),var(--b),var(--a));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shift 6s linear infinite}
+@keyframes shift{to{background-position:200% 0}}
+.role{font-size:clamp(18px,3vw,28px);color:var(--mute);margin:14px 0 22px;min-height:1.4em}
+.caret{display:inline-block;width:2px;height:1em;background:var(--a);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{max-width:620px;color:var(--mute);line-height:1.7}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--text);background:var(--card);cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn.p{background:linear-gradient(135deg,var(--a),var(--b));color:#06101c;border:0}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px -10px var(--a)}
+h2{font-size:30px;margin:0 0 26px}h2 span{color:var(--a)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{position:relative;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--card);backdrop-filter:blur(10px);transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s ease-out,border-color .3s;will-change:transform}
+.card:hover{border-color:var(--a)}
+.card::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 22%,transparent),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:6px 0 0;color:var(--mute);line-height:1.6;font-size:14px}
+.tag{display:inline-block;font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute);margin:10px 6px 0 0}
+.bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--a),var(--b));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.row{display:flex;justify-content:space-between;font-size:14px;margin-top:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+.contact a{color:var(--a);text-decoration:none}
+footer{position:relative;z-index:1;text-align:center;color:var(--mute);font-size:13px;padding:30px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media print{#fx,nav,.btns{display:none}body{background:#fff;color:#000}.card{border:1px solid #bbb;background:#fff;transform:none}.rv{opacity:1;transform:none}.bar i{width:var(--w)!important}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<nav>
+ <a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+ <button id="theme" title="Change theme">Theme</button>
+ <button id="motion" title="Use device motion (phones)">Motion</button>
+</nav>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const DATA={
+ name:"Akshay Yadav",
+ roles:["BSc Data Science Student","Python, NumPy and Pandas","Fast learner","PC optimization and troubleshooting"],
+ intro:"Second-year BSc Data Science student with training in NumPy and Pandas and strong practical computer skills. A quick thinker who is eager to learn, looking for an internship or entry-level opportunity.",
+ github:"https://github.com/akshayyadav2529",
+ email:"[Email Address]", phone:"[Phone Number]", linkedin:"",
+ skills:[["Python",70],["NumPy",75],["Pandas",75],["PC optimization",90],["OS booting and installation",90],["Quick learning",95]],
+ education:[{t:"BSc in Data Science",s:"[College / University Name], [City]",d:"[Start Year] – Present (Second Year)"}],
+ courses:[{t:"NumPy and Pandas",s:"[Institute / Platform]",d:"[Year of Completion]"}],
+ projects:[{t:"Project One",d:"Describe a Pandas or NumPy project here, for example cleaning and analysing a dataset.",tags:["Python","Pandas"],url:"https://github.com/akshayyadav2529"},
+           {t:"Project Two",d:"Add another project and what you learned from it.",tags:["NumPy","Data analysis"],url:"https://github.com/akshayyadav2529"}]
+};
+/* ================================== */
+const $=(s,r=document)=>r.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const card=(h,p,x="")=>`<div class="card rv"><h3>${esc(h)}</h3><p>${esc(p)}</p>${x}</div>`;
+$("#app").innerHTML=`
+<section class="hero" id="top">
+ <p style="color:var(--a);margin:0 0 10px;font-weight:600">Hello, I'm</p>
+ <h1><span class="grad">${esc(DATA.name)}</span></h1>
+ <div class="role"><span id="typed"></span><span class="caret"></span></div>
+ <p class="lead">${esc(DATA.intro)}</p>
+ <div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn" href="${DATA.github}" target="_blank" rel="noopener">GitHub</a><button class="btn" onclick="print()">Download CV (PDF)</button></div>
+</section>
+<section id="about"><h2 class="rv">About <span>me</span></h2><div class="grid">
+ ${card("Data skills","Trained in NumPy and Pandas for handling and analysing data.")}
+ ${card("Computer expert","Comfortable with PC optimization, OS booting and installation.")}
+ ${card("Mindset","Fast thinker, always eager to learn anything new.")}</div></section>
+<section id="skills"><h2 class="rv">My <span>skills</span></h2><div class="grid">
+ ${DATA.skills.map(([n,v])=>`<div class="card rv"><div class="row" style="margin:0"><b>${esc(n)}</b><span class="n" data-v="${v}">0%</span></div><div class="bar"><i data-w="${v}" style="--w:${v}%"></i></div></div>`).join("")}</div></section>
+<section id="education"><h2 class="rv"><span>Education</span> and courses</h2><div class="grid">
+ ${DATA.education.concat(DATA.courses).map(e=>card(e.t,e.s,`<p>${esc(e.d)}</p>`)).join("")}</div></section>
+<section id="projects"><h2 class="rv"><span>Projects</span></h2><div class="grid">
+ ${DATA.projects.map(p=>card(p.t,p.d,p.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")+`<p><a href="${p.url}" target="_blank" rel="noopener" style="color:var(--a);text-decoration:none">View on GitHub →</a></p>`)).join("")}</div></section>
+<section id="contact" class="contact"><h2 class="rv">Get in <span>touch</span></h2><div class="grid">
+ ${card("Email",DATA.email)}${card("Phone",DATA.phone)}
+ <div class="card rv"><h3>GitHub</h3><p><a href="${DATA.github}" target="_blank" rel="noopener">${DATA.github.replace("https://","")}</a></p></div></div></section>`;
+$("#foot").textContent=`© ${new Date().getFullYear()} ${DATA.name}`;
+
+/* typing effect */
+(()=>{const el=$("#typed");let r=0,c=0,del=false;const R=DATA.roles;
+ (function tick(){const w=R[r];c+=del?-1:1;el.textContent=w.slice(0,c);let d=del?35:70;
+  if(!del&&c===w.length){del=true;d=1400}else if(del&&c===0){del=false;r=(r+1)%R.length;d=300}setTimeout(tick,d)})()})();
+
+/* scroll reveal + skill bars */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("on");
+ const b=$("i[data-w]",e.target);if(b){b.style.width=b.dataset.w+"%";const n=$(".n",e.target),v=+n.dataset.v,t0=performance.now();
+  (function f(t){const k=Math.min((t-t0)/1400,1);n.textContent=Math.round(v*(1-Math.pow(1-k,3)))+"%";k<1&&requestAnimationFrame(f)})(t0)}
+ io.unobserve(e.target)}),{threshold:.2});
+document.querySelectorAll(".rv").forEach(e=>io.observe(e));
+
+/* 3D tilt + glow on cards */
+document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c||e.pointerType==="touch")return;
+ const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+ c.style.setProperty("--ry",((x-.5)*10).toFixed(2)+"deg");c.style.setProperty("--rx",((.5-y)*10).toFixed(2)+"deg");
+ c.style.setProperty("--mx",x*100+"%");c.style.setProperty("--my",y*100+"%")});
+document.addEventListener("pointerout",e=>{const c=e.target.closest&&e.target.closest(".card");if(c){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")}});
+
+/* themes */
+const themes=["aurora","sunset","light"];let ti=Math.max(0,themes.indexOf(localStorage.getItem("th")||"aurora"));
+const setTheme=()=>{document.documentElement.dataset.theme=themes[ti];try{localStorage.setItem("th",themes[ti])}catch(e){}colors()};
+$("#theme").onclick=()=>{ti=(ti+1)%themes.length;setTheme()};
+
+/* motion-reactive particle canvas (mouse, touch and device tilt), delta-time for steady high fps */
+const cv=$("#fx"),g=cv.getContext("2d");let W,H,dpr,P=[],col=["#5eead4","#818cf8"];
+const mouse={x:-999,y:-999},tilt={x:0,y:0};
+function colors(){const s=getComputedStyle(document.documentElement);col=[s.getPropertyValue("--a").trim(),s.getPropertyValue("--b").trim()]}
+function size(){dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;g.setTransform(dpr,0,0,dpr,0,0);
+ const n=Math.min(110,Math.round(W*H/14000));P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*30,vy:(Math.random()-.5)*30,z:Math.random()*.8+.2}))}
+addEventListener("resize",size);
+addEventListener("pointermove",e=>{mouse.x=e.clientX;mouse.y=e.clientY});
+addEventListener("pointerleave",()=>{mouse.x=mouse.y=-999});
+$("#motion").onclick=async()=>{try{const D=window.DeviceOrientationEvent;if(D&&D.requestPermission&&await D.requestPermission()!=="granted")return;
+ addEventListener("deviceorientation",e=>{tilt.x=Math.max(-1,Math.min(1,(e.gamma||0)/30));tilt.y=Math.max(-1,Math.min(1,((e.beta||0)-45)/30))});
+ $("#motion").textContent="Motion on"}catch(e){}};
+const still=matchMedia("(prefers-reduced-motion:reduce)").matches;let last=performance.now();
+function frame(t){const dt=Math.min((t-last)/1000,.05);last=t;g.clearRect(0,0,W,H);
+ const sx=window.scrollY*.04;
+ for(const p of P){const dx=p.x-mouse.x,dy=p.y-mouse.y,d=Math.hypot(dx,dy);
+  if(d<150&&d>0){const f=(150-d)/150*260*dt;p.vx+=dx/d*f;p.vy+=dy/d*f}
+  p.vx+=tilt.x*60*dt*p.z;p.vy+=tilt.y*60*dt*p.z;p.vx*=.985;p.vy*=.985;
+  if(!still){p.x+=p.vx*dt;p.y+=p.vy*dt}
+  if(p.x<-10)p.x=W+10;if(p.x>W+10)p.x=-10;if(p.y<-10)p.y=H+10;if(p.y>H+10)p.y=-10}
+ for(let i=0;i<P.length;i++){const a=P[i],ay=(a.y-sx*a.z+H)%H;
+  g.globalAlpha=.8*a.z;g.fillStyle=col[i%2];g.beginPath();g.arc(a.x,ay,1.6*a.z+.6,0,6.283);g.fill();
+  for(let j=i+1;j<P.length;j++){const b=P[j],by=(b.y-sx*b.z+H)%H,d=Math.hypot(a.x-b.x,ay-by);
+   if(d<120){g.globalAlpha=(1-d/120)*.35;g.strokeStyle=col[0];g.lineWidth=.7;g.beginPath();g.moveTo(a.x,ay);g.lineTo(b.x,by);g.stroke()}}}
+ requestAnimationFrame(frame)}
+setTheme();size();requestAnimationFrame(frame);
+</script>
+</body></html>
